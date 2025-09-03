@@ -6,4 +6,4 @@ def gjennomsnitt(liste):
 
 print(gjennomsnitt([]))
 print(gjennomsnitt([1,2,3]))
-print(gjennomsnitt([10,20,30]))
+print(gjennomsnitt([10,20,30,40]))
